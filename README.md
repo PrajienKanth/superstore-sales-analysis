@@ -76,15 +76,15 @@ flowchart LR
 
 ### Overview
 
-![Overview page](screenshots/overview.png)
+![Overview page](screenshots/overview.jpg)
 
 ### Products & Regions
 
-![Products & Regions page](screenshots/products-regions.png)
+![Products & Regions page](screenshots/products-regions.jpg)
 
 ### Discount & Shipping
 
-![Discount & Shipping page](screenshots/discount-shipping.png)
+![Discount & Shipping page](screenshots/discount-shipping.jpg)
 
 ## 💡 Recommendations
 
